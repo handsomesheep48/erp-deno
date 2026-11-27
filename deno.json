@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@libsql/client/web": "npm:@libsql/client@0.18.0/web"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window", "es2022"],
+    "strict": false
+  }
+}
